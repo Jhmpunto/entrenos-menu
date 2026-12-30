@@ -1,4 +1,4 @@
-const C='em-4';
+const C='em-5';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','manifest.webmanifest','icono-192.png'])).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 /* primero la red, para coger versiones nuevas; sin internet, lo guardado. Los datos de intervals.icu nunca se guardan aquí */
