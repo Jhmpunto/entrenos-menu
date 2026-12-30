@@ -1,4 +1,4 @@
-# Entrenos y menú
+# Plato Grande
 
 Aplicación web personal de ciclismo y nutrición. Se abre en el navegador y se puede instalar en el móvil.
 

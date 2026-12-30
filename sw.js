@@ -1,5 +1,5 @@
-const C='em-15';
-self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','manifest.webmanifest','icono-192.png'])).then(()=>self.skipWaiting()))});
+const C='em-16';
+self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','manifest.webmanifest','plato-192.png'])).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 /* primero la red, para coger versiones nuevas; sin internet, lo guardado. Los datos de intervals.icu nunca se guardan aquí */
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.hostname==='intervals.icu'||/(version\.txt|acceso\.json)$/.test(u.pathname))return;
